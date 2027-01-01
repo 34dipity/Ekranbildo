@@ -5,7 +5,7 @@ Capture and edit macOS screenshots with automatic annotation placement.
 ## Installation
 
 ```sh
-git clone https://github.com/P4suta/Ekranbildo.git
+git clone https://github.com/34dipity/Ekranbildo.git
 cd Ekranbildo
 mise install
 ```
